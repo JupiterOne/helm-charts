@@ -1103,6 +1103,16 @@ entries:
     version: 1.0.2
   jupiterone-integration-operator:
   - apiVersion: v2
+    appVersion: v0.10.8
+    created: "2026-12-10T21:23:26.411793951Z"
+    description: JupiterOne Integration Operator for running integrations in Kubernetes
+    digest: 29d85b06983493a50ed5553ce1496ac5c5ef20a30c0df7eaac5dc1f94314adb4
+    name: jupiterone-integration-operator
+    type: application
+    urls:
+    - https://github.com/JupiterOne/helm-charts/releases/download/jupiterone-integration-operator-1.11.2/jupiterone-integration-operator-1.11.2.tgz
+    version: 1.11.2
+  - apiVersion: v2
     appVersion: v0.10.5
     created: "2026-11-25T18:51:57.027219228Z"
     description: JupiterOne Integration Operator for running integrations in Kubernetes
@@ -2227,4 +2237,4 @@ entries:
     urls:
     - https://github.com/JupiterOne/helm-charts/releases/download/wazuh-1.0.1/wazuh-1.0.1.tgz
     version: 1.0.1
-generated: "2026-11-25T18:51:57.027695586Z"
+generated: "2026-12-10T21:23:26.41244285Z"
